@@ -27,6 +27,13 @@ Turnkey GNU/Linux is an open source library of Debian based system images packag
 
 ##Gitflow
 
+Development of TKL is loosely based on [GitHub Flow](http://scottchacon.com/2011/08/31/github-flow.html), a widely accepted set of guidelines for contributing to projects on GitHub. As such, TKL development follows these guidelines: 
+* Anything in the master branch is deployable (builds that have successfully been proven to work)
+* When working on something new (ie: a bugfix or a new feature), create a descriptively named branch off of the master. Each new branch should address a single issue. 
+* Commit to that branch locally and regularly. Source code should be documented and rational for changes included in commits.
+* Open a pull request for help, feedback or branch merging.
+* Once someone else has reviewed and signed off on the changes, the project maintainer or a 
+
 All TKL source code is managed by [Git](https://git-scm.com/documentation) and hosted here on GitHub under either:
 * [turnkeylinux](https://github.com/turnkeylinux) for Turnkey related components and projects
 * [turnkeylinux-apps](https://github.com/turnkeylinux-apps) for Turnkey appliances
