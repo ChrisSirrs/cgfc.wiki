@@ -4,5 +4,17 @@ The following is a consolidated series of guidelines for contributions to Turnke
 
 
 ###Contents
+
+[General Information](#general-information)
 * [About Turnkey Linux](#about-turnkey-linux)
 * [Development Toolchain](#development-toolchain)
+
+### General Information
+
+###About Turnkey Linux
+
+Turnkey GNU/Linux is an open source library of Debian based system images packaged as virtual appliances. Virtual appliances function as self contained systems that are capable of running on industry standard hardware or virtual machines created through software such as Virtualbox. Consult [this guide](https://www.turnkeylinux.org/docs/installation-appliances-virtualbox-new) for a basic overview on how to install virtual appliances.
+
+###Development Toolchain
+
+* [TKLDev](https://www.turnkeylinux.org/tkldev): As "the mother of all Turnkey apps", TKLDev is a self contained appliance that is capable of rapidly prototyping new Linux distributions and building existing integrations from source material. For more detailed information on using this appliance, consult the docs in the [TKLDev repository](https://github.com/turnkeylinux-apps/tkldev/tree/master/docs) here on GitHub.
