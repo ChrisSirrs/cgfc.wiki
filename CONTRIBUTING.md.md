@@ -12,6 +12,7 @@ The following is a consolidated series of guidelines for contributions to Turnke
 [Contributing](#contributing)
 * [GitFlow](#gitflow)
 * [Contribution Walkthrough](#contribution-walkthrough)
+* [Bug reports and feature requests](bug-reports-and-feature-requests)
 
 ### General Information
 
@@ -70,6 +71,33 @@ Collaboration is facilitated over GitHub through the use of [fork](https://help.
 
 **Make your changes:**
 
-* 
+* Create a branch with a descriptive name related to your changes. Note that you are limited to one ``pull request`` per branch.
 
+    `git checkout -b DESCRIPTIVE_BRANCH_NAME`
 
+* Make your changes, testing and committing as you progress. Remember to only address one issue per branch / pull request.
+* Perform final testing before pushing any changes.
+
+**Push changes and submit a pull request:**
+
+Now that you're finished and all changes are committed, you need to push them to your GitHub repository:
+
+    `git push origin DESCRIPTIVE_BRANCH_NAME`
+
+Finally, submit a ``pull request``so that the maintainer or a core developer may review your changes and merge them into the official repository.If for some reason the maintainer or one of the core developers has a problem with your change, they won't want to merge until fixed. However, whenever you commit and push more changes to that branch of your code, they will be included in that original pull request until it is closed.
+
+#Bug Reports and feature requests
+
+TKL uses GitHub's project management features to track development. Included in these features are the [issue tracker](https://github.com/turnkeylinux/tracker/issues/) (used to report bugs and record feature requests) and the [Wiki](https://github.com/turnkeylinux/tracker/wiki) (used to propose and track appliance candidates and as a general purpose whiteboard for TKL development). 
+
+Note that the tracker is not intended to for use as a forum for support or general discussion. For technical support or general discussion, please use the appropriate [forum](https://www.turnkeylinux.org/forum).
+
+The ideal bug / issue report includes:
+* A detailed description of the bug / issue
+* Step by step instructions on how it may be reproduced
+* Any other relevant information including appliance names, version number, deployment methods (ISO, OpenStack, Amazon EC2), changes made prior to the bug / issue, etc.
+
+The ideal feature request includes:
+* A detailed description of the feature and the component it relates to
+* One or more cases in which the feature might be of use
+* Any other relevant information
