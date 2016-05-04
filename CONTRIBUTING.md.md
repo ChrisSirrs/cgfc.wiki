@@ -1,6 +1,6 @@
 #Contributing to Turnkey
 
-The following is a consolidated series of guidelines for contributions to Turnkey Linux (TKL). These guidelines are derived from a number of existing documents that are currently spread across GitHub and the [documentation](https://www.turnkeylinux.org/docs) section of the TKL website.If you feel that these guidelines are lacking, feel free to make changes as you see fit.
+The following is a consolidated series of guidelines for contributions to Turnkey Linux (TKL). These guidelines are derived from a number of existing documents that are currently spread across GitHub and the [documentation](https://www.turnkeylinux.org/docs) section of the TKL website. If you feel that these guidelines are lacking, feel free to make changes as you see fit.
 
 
 ###Contents
@@ -11,31 +11,40 @@ The following is a consolidated series of guidelines for contributions to Turnke
 
 [Contributing](#contributing)
 * [GitFlow](#gitflow)
+* [Contribution Walkthrough](#contribution-walkthrough)
 
 ### General Information
 
-##About Turnkey Linux
+#About Turnkey Linux
 
 Turnkey GNU/Linux is an open source library of Debian based system images packaged as virtual appliances. Virtual appliances function as self contained systems that are capable of running on industry standard hardware or virtual machines created through software such as Virtualbox. Consult [this guide](https://www.turnkeylinux.org/docs/installation-appliances-virtualbox-new) for a basic overview on how to install virtual appliances.
 
-##Development Toolchain
+All TKL source code is managed by [Git](https://git-scm.com/documentation) and hosted here on GitHub under either:
+* [turnkeylinux](https://github.com/turnkeylinux) for Turnkey related components and projects.
+* [turnkeylinux-apps](https://github.com/turnkeylinux-apps) for Turnkey appliances.
+
+Developers with good ideas are encouraged to be bold and contribute code. Use the source Luke!
+
+#Development Toolchain
 
 * [TKLDev](https://www.turnkeylinux.org/tkldev): This is the recommended tool for appliance development. As "the mother of all Turnkey apps", TKLDev is a self contained appliance that is capable of rapidly prototyping new Linux distributions and building existing integrations from source material. For more detailed information on using this appliance, consult the docs in the [TKLDev repository](https://github.com/turnkeylinux-apps/tkldev/tree/master/docs) here on GitHub.
 * [TKLPatch](https://www.turnkeylinux.org/docs/tklpatch): A set of shell scripts that may be used to customize and extend existing virtual appliances. While recent versions of TKLDev enable the creation of appliances from source, TKLPatch may still be used for light customization.
 
 ###Contributing
 
-##Gitflow
+#Gitflow
 
-Development of TKL is loosely based on [GitHub Flow](http://scottchacon.com/2011/08/31/github-flow.html), a widely accepted set of guidelines for contributing to projects on GitHub. As such, TKL development follows these guidelines: 
+Development of TKL is loosely based on [GitHub Flow](http://scottchacon.com/2011/08/31/github-flow.html), a widely accepted set of guidelines for contributing to projects over GitHub. As such, TKL development follows these basic guidelines: 
 * Anything in the master branch is deployable (builds that have successfully been proven to work)
 * When working on something new (ie: a bugfix or a new feature), create a descriptively named branch off of the master. Each new branch should address a single issue. 
 * Commit to that branch locally and regularly. Source code should be documented and rational for changes included in commits.
 * Open a pull request for help, feedback or branch merging.
-* Once someone else has reviewed and signed off on the changes, the project maintainer or a 
+* Once someone else has reviewed and signed off on the changes, the project maintainer or a core developer will merge it with the official repository.
+* Once it is merged and pushed to the master, the project should be rebuilt and released immediately. 
 
-All TKL source code is managed by [Git](https://git-scm.com/documentation) and hosted here on GitHub under either:
-* [turnkeylinux](https://github.com/turnkeylinux) for Turnkey related components and projects
-* [turnkeylinux-apps](https://github.com/turnkeylinux-apps) for Turnkey appliances
+Collaboration is facilitated over GitHub through the use of [fork](https://help.github.com/articles/fork-a-repo/) and [pull requests](https://help.github.com/articles/using-pull-requests/).In order to make use of these features, developers will need to [create a GitHub account]() and add their SSH public key if they have not already done so.
 
-Collaboration is facilitated over GitHub through the use of [fork](https://help.github.com/articles/fork-a-repo/) and [pull requests](https://help.github.com/articles/using-pull-requests/). 
+#Contribution Walkthrough
+
+* **Fork and clone source:**
+
