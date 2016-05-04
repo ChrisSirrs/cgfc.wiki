@@ -46,5 +46,30 @@ Collaboration is facilitated over GitHub through the use of [fork](https://help.
 
 #Contribution Walkthrough
 
-* **Fork and clone source:**
+**Fork and clone source:**
+* To begin, login and find a repository that you would like to work on.
+* Within the desired repository, press the ``fork`` button to fork the repository. 
+* The repository will then need to be cloned before you can work on it. You can do so with this snippet of code:
+
+   `git clone git@github.com:USERNAME/PROJECTNAME.git`
+
+* Once the repository has been cloned, it will have a ``remote`` called ``origin``. This will point to your newly created fork on GitHub rather than the original repository.
+*You will need to add another ``remote`` in order to keep track of the original repository. In this example, it will be called ``upstream``:
+
+   `cd PROJECTNAME`
+
+   `git remote add upstream https://github.com/ORGANIZATION/PROJECTNAME.git`
+
+   `# Fetch any new changes to the original repository`
+
+   `git fetch upstream`
+
+   `# Merge any changes fetched into your working branch`
+
+   `git merge upstream/master`
+
+**Make your changes:**
+
+* 
+
 
