@@ -1,9 +1,9 @@
-#Contributing to Turnkey
+###Contributing to Turnkey
 
 The following is a consolidated series of guidelines for contributions to Turnkey Linux (TKL). These guidelines are derived from a number of existing documents that are currently spread across GitHub and the [documentation](https://www.turnkeylinux.org/docs) section of the TKL website. If you feel that these guidelines are lacking, feel free to make changes as you see fit.
 
 
-###Contents
+#Contents
 
 [General Information](#general-information)
 * [About Turnkey Linux](#about-turnkey-linux)
@@ -14,7 +14,7 @@ The following is a consolidated series of guidelines for contributions to Turnke
 * [Contribution Walkthrough](#contribution-walkthrough)
 * [Bug reports and feature requests](bug-reports-and-feature-requests)
 
-### General Information
+## General Information
 
 #About Turnkey Linux
 
@@ -31,7 +31,7 @@ Developers with good ideas are encouraged to be bold and contribute code. Use th
 * [TKLDev](https://www.turnkeylinux.org/tkldev): This is the recommended tool for appliance development. As "the mother of all Turnkey apps", TKLDev is a self contained appliance that is capable of rapidly prototyping new Linux distributions and building existing integrations from source material. For more detailed information on using this appliance, consult the docs in the [TKLDev repository](https://github.com/turnkeylinux-apps/tkldev/tree/master/docs) here on GitHub.
 * [TKLPatch](https://www.turnkeylinux.org/docs/tklpatch): A set of shell scripts that may be used to customize and extend existing virtual appliances. While recent versions of TKLDev enable the creation of appliances from source, TKLPatch may still be used for light customization.
 
-###Contributing
+##Contributing
 
 #Gitflow
 
