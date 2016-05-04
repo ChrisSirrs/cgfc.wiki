@@ -90,7 +90,7 @@ Finally, submit a ``pull request``so that the maintainer or a core developer may
 
 TKL uses GitHub's project management features to track development. Included in these features are the [issue tracker](https://github.com/turnkeylinux/tracker/issues/) (used to report bugs and record feature requests) and the [Wiki](https://github.com/turnkeylinux/tracker/wiki) (used to propose and track appliance candidates and as a general purpose whiteboard for TKL development). 
 
-Note that the tracker is not intended to for use as a forum for support or general discussion. For technical support or general discussion, please use the appropriate [forum](https://www.turnkeylinux.org/forum).
+Before opening a new issue, please check to see if a similar bug, issue or feature request already exists in the tracker. If a similar topic is currently open, post a comment stating that it also affects you. Knowing an issue affects multiple users is useful when we decide how to prioritize limited development resources. Please try and include any additional information you think might help us close the issue.
 
 The ideal bug / issue report includes:
 * A detailed description of the bug / issue
@@ -101,3 +101,5 @@ The ideal feature request includes:
 * A detailed description of the feature and the component it relates to
 * One or more cases in which the feature might be of use
 * Any other relevant information
+
+Note that the tracker is not intended to for use as a forum for support or general discussion. For technical support or general discussion, please use the appropriate [forum](https://www.turnkeylinux.org/forum).
