@@ -24,7 +24,7 @@ All TKL source code is managed by [Git](https://git-scm.com/documentation) and h
 * [turnkeylinux](https://github.com/turnkeylinux) for Turnkey related components and projects.
 * [turnkeylinux-apps](https://github.com/turnkeylinux-apps) for Turnkey appliances.
 
-Developers with good ideas are encouraged to be bold and contribute code. Use the source Luke!
+Developers with good ideas are encouraged to be bold and contribute code.
 
 ###Development Toolchain
 
