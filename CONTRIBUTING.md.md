@@ -57,14 +57,14 @@ Collaboration is facilitated over GitHub through the use of [fork](https://help.
 * Once the repository has been cloned, it will have a ``remote`` called ``origin``. This will point to your newly created fork on GitHub rather than the original repository.
 *You will need to add another ``remote`` in order to keep track of the original repository. In this example, it will be called ``upstream``:
 
-''''
+```
 cd PROJECTNAME
 git remote add upstream https://github.com/ORGANIZATION/PROJECTNAME.git
 # Fetch any new changes to the original repository
 git fetch upstream
 # Merge any changes fetched into your working branch
 git merge upstream/master
-''''
+```
 
 **Make your changes:**
 
