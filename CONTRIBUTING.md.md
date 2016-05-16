@@ -12,7 +12,7 @@ The following is a consolidated series of guidelines for contributions to TurnKe
 [Contributing](#contributing)
 * [GitFlow](#gitflow)
 * [Contribution Walkthrough](#contribution-walkthrough)
-* [Bug reports and feature requests](bug-reports-and-feature-requests)
+* [Bug reports and feature requests](#bug-reports-and-feature-requests)
 
 ## General Information
 
