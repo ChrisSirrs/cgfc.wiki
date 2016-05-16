@@ -1,12 +1,12 @@
-#Contributing to Turnkey
+#Contributing to TurnKey
 
-The following is a consolidated series of guidelines for contributions to Turnkey Linux (TKL). These guidelines are derived from a number of existing documents that are currently spread across GitHub and the [documentation](https://www.turnkeylinux.org/docs) section of the TKL website. If you feel that these guidelines are lacking, feel free to make changes as you see fit.
+The following is a consolidated series of guidelines for contributions to TurnKey Linux (TKL). These guidelines are derived from a number of existing documents that are currently spread across GitHub and the [documentation](https://www.turnkeylinux.org/docs) section of the TKL website. If you feel that these guidelines are lacking, feel free to make changes as you see fit.
 
 
 ##Contents
 
 [General Information](#general-information)
-* [About Turnkey Linux](#about-turnkey-linux)
+* [About TurnKey Linux](#about-turnkey-linux)
 * [Development Toolchain](#development-toolchain)
 
 [Contributing](#contributing)
@@ -16,19 +16,19 @@ The following is a consolidated series of guidelines for contributions to Turnke
 
 ## General Information
 
-###About Turnkey Linux
+###About TurnKey Linux
 
-Turnkey GNU/Linux is an open source library of Debian based system images packaged as virtual appliances. Virtual appliances function as self contained systems that are capable of running on industry standard hardware or virtual machines created through software such as Virtualbox. Consult [this guide](https://www.turnkeylinux.org/docs/installation-appliances-virtualbox-new) for a basic overview on how to install virtual appliances.
+TurnKey GNU/Linux is an open source library of Debian based system images packaged as virtual appliances. Virtual appliances function as self contained systems that are capable of running on industry standard hardware or virtual machines created through software such as Virtualbox. Consult [this guide](https://www.turnkeylinux.org/docs/installation-appliances-virtualbox-new) for a basic overview on how to install virtual appliances.
 
 All TKL source code is managed by [Git](https://git-scm.com/documentation) and hosted here on GitHub under either:
-* [turnkeylinux](https://github.com/turnkeylinux) for Turnkey related components and projects.
-* [turnkeylinux-apps](https://github.com/turnkeylinux-apps) for Turnkey appliances.
+* [turnkeylinux](https://github.com/turnkeylinux) for TurnKey related components and projects.
+* [turnkeylinux-apps](https://github.com/turnkeylinux-apps) for TurnKey appliances.
 
 Developers with good ideas are encouraged to be bold and contribute code.
 
 ###Development Toolchain
 
-* [TKLDev](https://www.turnkeylinux.org/tkldev): This is the recommended tool for appliance development. As "the mother of all Turnkey apps", TKLDev is a self contained appliance that is capable of rapidly prototyping new Linux distributions and building existing integrations from source material. For more detailed information on using this appliance, consult the docs in the [TKLDev repository](https://github.com/turnkeylinux-apps/tkldev/tree/master/docs) here on GitHub.
+* [TKLDev](https://www.turnkeylinux.org/tkldev): This is the recommended tool for appliance development. As "the mother of all TurnKey apps", TKLDev is a self contained appliance that is capable of rapidly prototyping new Linux distributions and building existing integrations from source material. For more detailed information on using this appliance, consult the docs in the [TKLDev repository](https://github.com/turnkeylinux-apps/tkldev/tree/master/docs) here on GitHub.
 * [TKLPatch](https://www.turnkeylinux.org/docs/tklpatch): A set of shell scripts that may be used to customize and extend existing virtual appliances. While recent versions of TKLDev enable the creation of appliances from source, TKLPatch may still be used for light customization.
 
 ##Contributing
@@ -57,17 +57,14 @@ Collaboration is facilitated over GitHub through the use of [fork](https://help.
 * Once the repository has been cloned, it will have a ``remote`` called ``origin``. This will point to your newly created fork on GitHub rather than the original repository.
 *You will need to add another ``remote`` in order to keep track of the original repository. In this example, it will be called ``upstream``:
 
-   `cd PROJECTNAME`
-
-   `git remote add upstream https://github.com/ORGANIZATION/PROJECTNAME.git`
-
-   `# Fetch any new changes to the original repository`
-
-   `git fetch upstream`
-
-   `# Merge any changes fetched into your working branch`
-
-   `git merge upstream/master`
+''''
+cd PROJECTNAME
+git remote add upstream https://github.com/ORGANIZATION/PROJECTNAME.git
+# Fetch any new changes to the original repository
+git fetch upstream
+# Merge any changes fetched into your working branch
+git merge upstream/master
+''''
 
 **Make your changes:**
 
