@@ -92,7 +92,10 @@ Before opening a new issue, please check to see if a similar bug, issue or featu
 The ideal bug / issue report includes:
 * A detailed description of the bug / issue
 * Step by step instructions on how it may be reproduced
-* Any other relevant information including appliance names, version number, deployment methods (ISO, OpenStack, Amazon EC2), changes made prior to the bug / issue, etc.
+* the output that is generated from using the ``turnkey-version`` command, which should look like this:
+```
+turnkey-appliance_name-major_version.minor_version-debian_codename-architecture
+```
 
 The ideal feature request includes:
 * A detailed description of the feature and the component it relates to
